@@ -61,11 +61,11 @@ h3{
 }
 /* The active dot on the cube surface */
 .hotspot-card {
-    width: 46px;
-    height: 46px;
+    width: 55px;
+    height: 55px;
     border-radius: 50%;
-    border: 2px solid rgba(255,255,255,0.9);
-    background: rgba(20, 25, 45, 0.8);
+    border: 4px groove aliceblue;
+    background: rgba(36, 45, 83, 0.8);
     cursor: pointer;
     box-shadow:
         0 0 0 4px rgba(255,255,255,0.08),
