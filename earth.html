@@ -26,14 +26,13 @@
 </head>
 <body>
 
-    <header >
-    Earth 3D Viewer | Select Layout: 
-    <button id="earthButton" class="variant-buttons">🔆 Day</button>
+     <main class="viewer-layout">
+        <aside class="sidebar" aria-label="Placeholder information">
+            <h2>Earth 3D Viewer</h2> <h3>Select Layout:</h3>  
+    <button id="earthButton" class="variant-buttons">🔆 Day</button><br>
     <button id="nightButton" class="variant-buttons">🌙 Night</button>
-
-    </header>
-    <div class="centerback"><h1>⏳ Loading 3D Scene...</h1></div>
-    
+           <p><a href="https://modelviewer.dev/" target="_blank">https://modelviewer.dev/</a></p>
+        </aside>
     <div class="model-container">
         <model-viewer 
             src="earth.glb" 
@@ -64,11 +63,8 @@
         </model-viewer>
 		
     </div>
-	
-    <footer>
-	
-    Guillermo R Monroy - 2026 - <a href="index.html" target="_self">HOME</a>
-    </footer>
+	</main>
+   
     <script type="module">
 	const viewer = document.querySelector('#portfolio-cube');
 

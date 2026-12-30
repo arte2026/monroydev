@@ -14,10 +14,20 @@
 </head>
 <body>
 
-    <header >
-     <h3>3D Museum Sculpture Gallery</h3>
-    </header>
-    <div class="centerback"><h1>⏳ Loading 3D Scene...</h1></div>
+     <main class="viewer-layout">
+        <aside class="sidebar" aria-label="Placeholder information">
+            <h1>Sculpture Gallery</h1>
+            
+            <div>
+    <button class="model-btn active" onclick="loadModel('snake')">Aztec Snake</button>
+    <button class="model-btn" onclick="loadModel('toltec')">Toltec Atlantean</button>
+	<button class="model-btn" onclick="loadModel('lewis')">Lewis Chessmen</button>
+        <button class="model-btn" onclick="loadModel('cara')">Caravanserai</button>
+        <button class="model-btn" onclick="loadModel('torso2')">Torso Sculpture</button>
+        <button class="model-btn" onclick="loadModel('stauton')">Stauton Chess</button>
+        <button class="model-btn" onclick="loadModel('frame')">Oil Painting</button>
+  </div>
+        </aside>
 	
     <div class="model-container">
         <model-viewer 
@@ -50,19 +60,7 @@
 		
     </div>
 	
-    <footer>
-	<div>
-    <button class="model-btn active" onclick="loadModel('snake')">Aztec Snake</button>
-    <button class="model-btn" onclick="loadModel('toltec')">Toltec Atlantean</button>
-	<button class="model-btn" onclick="loadModel('lewis')">Lewis Chessmen</button>
-        <button class="model-btn" onclick="loadModel('cara')">Caravanserai</button>
-        <button class="model-btn" onclick="loadModel('torso2')">Torso Sculpture</button>
-        <button class="model-btn" onclick="loadModel('stauton')">Stauton Chess</button>
-        <button class="model-btn" onclick="loadModel('frame')">Oil Painting</button>
-  </div>
-    
-    </footer>
-	
+	</main>
     <script>
     const viewer = document.querySelector('#mainViewer');
     
