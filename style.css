@@ -65,6 +65,14 @@
   }
 }
 
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 48;
+        font-size: clamp(1.25rem, 3vw, 2rem);
+}
 
 .sidebar {
     box-sizing: border-box;
@@ -81,7 +89,7 @@
 }
 
 .sidebar h2 {
-   
+   margin: 0px;
     font-size: clamp(1.25rem, 2vw, 1.75rem);
     font-weight: normal;
 }
@@ -89,6 +97,7 @@
 .sidebar p {
     color: rgba(255, 255, 255, 0.82);
     line-height: 1.65;
+    margin: 0px;
 }
 
 .model-container {
@@ -298,8 +307,8 @@ footer a {
       cursor: pointer;
       font-weight: 500;
       transition: all 0.2s ease;
-	  margin: 20px;
-      font-size: x-large;
+	  margin: 15px;
+      font-size: large;
       font-family:"Inter", sans-serif ;
     }
     .model-btn:hover {
@@ -323,14 +332,6 @@ footer a {
             padding: 1rem 1.25rem;
         }
 
-        .sidebar h2 {
-            margin-bottom: 0.5rem;
-        }
-
-        .sidebar p {
-            margin: 0;
-        }
-
         .model-container {
             flex: 1 1 auto;
             width: 100%;
@@ -339,5 +340,41 @@ footer a {
     }
     a {
 color: white
+ }
 
-    }
+    /* Chrome, Edge, Safari and Opera */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: #f1f5f9;
+  border-radius: 9px;
+}
+*::-webkit-scrollbar-track:hover { background-color: #e2e8f0; }
+*::-webkit-scrollbar-track:active { background-color: #cbd5e1; }
+
+*::-webkit-scrollbar-thumb {
+  background-color: #64748b;
+  /* a transparent border with background-clip makes a gap around the thumb */
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  border-radius: 5px;
+  min-height: 40px;
+  min-width: 40px;
+}
+*::-webkit-scrollbar-thumb:hover { background-color: #475569; }
+*::-webkit-scrollbar-thumb:active { background-color: #334155; }
+
+*::-webkit-scrollbar-corner { background-color: #f1f5f9; }
+*::-webkit-scrollbar-button { display: none; }
+
+/* Firefox: only a thumb and track colour and a width keyword. Kept inside @supports,
+   because Chrome and Edge 121+ ignore all the rules above once scrollbar-color is set. */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #64748b #f1f5f9;
+  }
+}
